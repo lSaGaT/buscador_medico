@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+build/
+dist/
+coverage/
+
+# Environment files (security)
+.env
+.env.local
+.env.*.local
+
+# Senhas e credenciais (security)
+senhas.txt
+senhas*.txt
+*.key
+*.pem
+credentials.json
+
+# System files
+.DS_Store
+*.log
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+*.egg-info/
+
+# Playwright
+.playwright/
+
+# Logs
+logs/
+*.log
